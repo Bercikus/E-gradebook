@@ -1,0 +1,47 @@
+pinia ma byc w composition api
+storage płatny wiec zroic lokalnie
+
+
+15.01 - udało się:
+- podłączyć pinia w ten sosób że działa wywoływanie funkcji logowania i wylogowywania
+- pinia zawiera zmienną globalną obiektu user który zawiera inormacje o zallogowaniu
+
+
+Dodac mozliwosc wyboru klasy w rejstracji (wyswietlic dostepne klasy)
+
+Zrobic cos z watchem w MarkList - rozwiazanie, pobierac doc uzytkownika wtedy gdy bedziemy tych pól potrzebowac
+
+
+
+
+
+Dodać mozliwost tworzenia klas pzy rejstracji uzytkownika
+ogarnąć dodawaie daty przy wpisywaniu oceny
+
+
+Dodać chowane sekcje przez uzytkownika
+
+
+Dołączyć mój menager zadań ?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
